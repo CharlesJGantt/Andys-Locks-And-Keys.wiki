@@ -4,11 +4,11 @@ Minecraft Bedrock **26.30 or newer**. Cheats and experiments are not required.
 
 ## Install
 
-1. Download [`Andys_Locks_And_Keys_0.11.2.mcaddon`](https://github.com/CharlesJGantt/Andys-Locks-And-Keys).
+1. Download [`Andys_Locks_And_Keys_0.11.3.mcaddon`](https://github.com/CharlesJGantt/Andys-Locks-And-Keys).
 2. Open it with Minecraft Bedrock.
 3. Activate **Andy's Locks & Keys [BP]**.
 4. Confirm **Andy's Locks & Keys [RP]** is active.
-5. Both packs must show the same version **0.11.2**.
+5. Both packs must show the same version **0.11.3**.
 
 Back up the world before installing or updating.
 

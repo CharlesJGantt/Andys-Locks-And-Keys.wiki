@@ -2,7 +2,7 @@
 
 ## The padlock is missing or floating
 
-- Confirm **Andy's Locks & Keys [RP]** is active and matches the Behavior Pack version **0.11.2**.
+- Confirm **Andy's Locks & Keys [RP]** is active and matches the Behavior Pack version **0.11.3**.
 - Remove older Locks & Keys packs from global storage, then re-import.
 - If you updated from an older test build, break the door, place it again, and lock it fresh.
 
@@ -48,7 +48,7 @@
 
 ## Pack versions do not match
 
-Delete both packs from global resources and re-import `Andys_Locks_And_Keys_0.11.2.mcaddon`.
+Delete both packs from global resources and re-import `Andys_Locks_And_Keys_0.11.3.mcaddon`.
 
 ## Bug reports
 

@@ -20,3 +20,12 @@
 - Owner identity is a world-local player id, not Xbox/XUID.
 - Hoppers can still insert or extract items from locked chests and barrels. The stable Script API has no cancellable hopper-transfer event.
 - Chest boats, chest minecarts, and shulker boxes cannot be locked.
+
+## Andy's Better Double Doors
+
+[Andy's Better Double Doors](https://github.com/CharlesJGantt/Andys-Better-Double-Doors) 0.1.15+ can open a locked matching entrance with proximity only after Locks & Keys **0.11.3+** authorizes that player with the same owner, bound-key, Master Key, shared, group, and public rules used for a normal open.
+
+- Security mode stays fail-closed. Better Double Doors cannot bypass a lock.
+- Secured redstone synchronization requires **Redstone Allowed**.
+- Different Lock IDs on adjacent members stay separate and are never merged.
+- Better Double Doors is optional. This add-on works without it.

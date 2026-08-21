@@ -27,3 +27,7 @@ When you are allowed to open one leaf of a locked pair, the other leaf matches.
 Trapped Chests keep vanilla redstone output for authorized opens. Denied clicks never open them, so they do not pulse.
 
 Container `open_bit` (the chest/barrel lid animation) is not treated as a door open state.
+
+## Andy's Better Double Doors
+
+With Locks & Keys **0.11.3+** and [Andy's Better Double Doors](https://github.com/CharlesJGantt/Andys-Better-Double-Doors), proximity opening asks Locks & Keys first. Security mode stays fail-closed. Redstone synchronization of a locked set requires **Redstone Allowed**.
